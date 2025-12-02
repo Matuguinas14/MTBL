@@ -1,0 +1,180 @@
+/* --- SPRING TO CHERRY BLOSSOM TRAVEL THEME --- */
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #E4F9FF;
+    color: #8B5E3C;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    transition: background 0.5s;
+}
+
+header {
+    background: linear-gradient(90deg, #B7F7E3 60%, #FFFACD 100%);
+    color: #8B5E3C;
+    padding: 1.5em 0 1em 0;
+    text-align: center;
+    box-shadow: 0 2px 8px #8B5E3C22;
+    transition: background 0.4s, box-shadow 0.4s;
+}
+
+/* Navigation - spring theme, horizontal, no bullets */
+nav ul {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    gap: 2em;
+}
+nav li {
+    display: inline-block;
+}
+
+/* Nav link states and transitions */
+nav a {
+    transition: 
+        background 0.4s,
+        color 0.4s,
+        box-shadow 0.4s,
+        transform 0.3s,
+        outline 0.3s;
+    font-weight: bold;
+    padding: 0.5em 1.2em;
+    border-radius: 20px;
+    background: #D6E6FF;
+    color: #8B5E3C;
+    box-shadow: 0 2px 8px #B7F7E344;
+    display: inline-block;
+}
+nav a:link {
+    background: #B7F7E3;
+    color: #355C7D;
+}
+nav a:visited {
+    background: #FFFACD;
+    color: #8B5E3C;
+}
+nav a:hover, nav a:focus {
+    background: #FFC1CC; /* cherry blossom pink */
+    color: #8B5E3C;      /* branch brown */
+    transform: scale(1.15);
+    box-shadow: 0 4px 20px #FFC1CC88;
+    outline: none;
+}
+nav a:active {
+    background: #F88379;
+    color: #FFF0F5;
+    transform: scale(1.18);
+    box-shadow: 0 6px 24px #F8837988;
+}
+
+/* Main content area */
+main {
+    max-width: 850px;
+    margin: 2em auto;
+    padding: 2em;
+    background: #FFFACD;
+    border-radius: 20px;
+    box-shadow: 0 4px 24px #B7F7E344;
+    transition: box-shadow 0.3s, background 0.4s;
+}
+
+/* Remove boxed highlight for section:target */
+section:target {
+    background: inherit;
+    border: none;
+    box-shadow: none;
+    transition: none;
+}
+
+section img {
+    border-radius: 15px;
+    margin-bottom: 1em;
+    position: relative;
+    z-index: 1;
+    box-shadow: 0 4px 18px #B7F7E344;
+    transition: 
+        transform 0.5s cubic-bezier(.21,1.04,.66,1.01),
+        box-shadow 0.5s,
+        filter 0.5s;
+}
+
+/* Image zooms in, pops forward, and brightens */
+section img:hover {
+    transform: scale(1.8) rotate(-2deg);
+    box-shadow: 0 16px 60px #FFC1CCcc;
+    filter: brightness(1.15) contrast(1.15) saturate(1.12);
+    z-index: 10;
+}
+
+/* Paragraph pseudo-classes, transitions, and spring-to-cherry blossom colors */
+section p:first-child {
+    color: #355C7D;
+    font-weight: bold;
+    background: #B7F7E3;
+    padding: 0.6em;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px #B7F7E344;
+    transition: background 0.4s, color 0.4s, transform 0.3s, box-shadow 0.3s;
+}
+section p:first-child:hover {
+    background: #FFC1CC;
+    color: #8B5E3C;
+    transform: scale(1.06);
+    box-shadow: 0 4px 20px #FFC1CC88;
+}
+section p:nth-child(even) {
+    background: #D6E6FF;
+    border-left: 4px solid #B7F7E3;
+    padding-left: 0.8em;
+    border-radius: 8px;
+    transition: background 0.4s, border 0.3s, transform 0.3s, box-shadow 0.3s;
+}
+section p:nth-child(even):hover {
+    background: #FFF0F5;
+    border-left: 4px solid #FFC1CC;
+    transform: scale(1.04);
+    box-shadow: 0 2px 12px #FFC1CC55;
+}
+section p:not(:hover) {
+    opacity: 0.92;
+    transition: opacity 0.3s;
+}
+section p:hover {
+    background: #FFC1CC;
+    color: #8B5E3C;
+    box-shadow: 0 2px 12px #FFC1CC55;
+    transform: scale(1.03);
+    opacity: 1;
+    transition: background 0.2s, color 0.2s, box-shadow 0.2s, opacity 0.2s, transform 0.2s;
+}
+
+/* Footer with spring-to-cherry blossom transition */
+footer {
+    background: linear-gradient(90deg, #B7F7E3 40%, #D6E6FF 100%);
+    color: #8B5E3C;
+    text-align: center;
+    padding: 1.2em 0;
+    letter-spacing: 0.04em;
+    margin-top: 2em;
+    font-size: 1.05em;
+    box-shadow: 0 2px 12px #B7F7E344;
+    border-radius: 0 0 20px 20px;
+    transition: background 0.5s, color 0.4s, box-shadow 0.5s, transform 0.3s;
+}
+footer:hover {
+    background: linear-gradient(90deg, #FFC1CC 0%, #FFF0F5 100%);
+    color: #8B5E3C;
+    box-shadow: none;
+    transform: scale(1.05);
+    cursor: pointer;
+}
+footer p:first-child strong {
+    text-shadow: 0 2px 6px #FFC1CC88;
+    color: #F88379;
+    transition: color 0.3s, text-shadow 0.3s;
+}
